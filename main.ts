@@ -1,9 +1,8 @@
-// Button & Broom - hand-in program for the make.fun curling bounty.
-//
-// Runs under Node 22 with the standard library only, no install and no build
-// step. It copies this repository's game/ and screenshots/ into the output
-// directory (/output in the grader, MAKEFUN_OUTPUT_DIR locally) and writes
-// dossier.json there using buildDossier from the vendored make.fun library.
+// Button & Broom — Championship Edition, hand-in program for the make.fun
+// curling bounty. Node 22 standard library only, no install, no build step:
+// copies game/ and screenshots/ into the output directory (/output in the
+// grader, MAKEFUN_OUTPUT_DIR locally) and writes dossier.json there using
+// buildDossier from the vendored make.fun library.
 //
 // Local check:  mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
@@ -15,8 +14,8 @@ import { buildDossier } from './vendor/makefun-game.ts';
 const repoDir = fileURLToPath(new URL('.', import.meta.url));
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
-// The caps the bounty's gate applies. Only text_max_bytes shapes the dossier
-// bytes; the rest make this program refuse exactly what the gate would refuse.
+// The caps the bounty's gate applies; refusing here what the gate would
+// refuse keeps a bad entry from ever being handed in.
 const gateCaps = {
   text_max_bytes: 163840,
   screenshots: { max: 4, max_bytes: 262144 },
