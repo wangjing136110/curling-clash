@@ -1,4 +1,4 @@
-// Button & Broom — Championship Edition, hand-in program for the make.fun
+// Button & Broom — Grand Final Edition, hand-in program for the make.fun
 // curling bounty. Node 22 standard library only, no install, no build step:
 // copies game/ and screenshots/ into the output directory (/output in the
 // grader, MAKEFUN_OUTPUT_DIR locally) and writes dossier.json there using
